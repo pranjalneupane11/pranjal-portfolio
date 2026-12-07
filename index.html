@@ -1,792 +1,418 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
-
-    <meta
-        name="description"
-        content="Portfolio of Pranjal Neupane, a Computer Information Systems student at Youngstown State University."
-    >
-
-    <meta name="theme-color" content="#0E1626">
-
-    <title>Pranjal Neupane | Portfolio</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pranjal Neupane | Full-Stack Developer</title>
+  <meta name="claude:search" content="A personal developer portfolio website for a computer science student. Visitors scroll through a hero with a giant name behind a cut-out portrait, stacked project cards, an experience timeline, a 3D skills sphere, hobbies and a contact section. Light warm-grey design with orange accents and mouse-driven parallax.">
+  <meta name="description" content="Pranjal Neupane is a Computer Science Honors student at Youngstown State University who builds full-stack apps with Java, Spring Boot, React and PostgreSQL.">
+  <meta name="theme-color" content="#ebe9e4">
+  <meta property="og:title" content="Pranjal Neupane | Full-Stack Developer">
+  <meta property="og:description" content="CS Honors student at Youngstown State University building secure, tested full-stack software.">
+  <meta property="og:image" content="https://pranjalneupane11.github.io/pranjal-portfolio/assets/img/og.jpg">
+  <meta property="og:url" content="https://pranjalneupane11.github.io/pranjal-portfolio/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111'/%3E%3Ctext x='32' y='42' font-family='Arial Black,Arial' font-weight='900' font-size='26' text-anchor='middle' fill='%23ff5a1f'%3EPN%3C/text%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/img/pranjal.webp" as="image">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-    <!-- Header and Navigation -->
-    <header class="site-header">
-        <nav class="navbar container">
-
-            <a href="#home" class="logo">
-                PN
-            </a>
-
-            <button
-                id="menu-button"
-                class="menu-button"
-                type="button"
-                aria-label="Open navigation menu"
-                aria-expanded="false"
-            >
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-
-            <div id="nav-links" class="nav-links">
-                <a href="#home"><span class="nav-index">00</span>Home</a>
-                <a href="#about"><span class="nav-index">01</span>About</a>
-                <a href="#skills"><span class="nav-index">02</span>Skills</a>
-                <a href="#projects"><span class="nav-index">03</span>Projects</a>
-                <a href="#experience"><span class="nav-index">04</span>Experience</a>
-                <a href="#contact"><span class="nav-index">05</span>Contact</a>
-            </div>
-
-        </nav>
-    </header>
-
-
-    <main>
-
-        <!-- Hero Section -->
-        <section id="home" class="hero-section">
-
-            <div class="grid-backdrop" aria-hidden="true"></div>
-
-            <div class="container hero-grid">
-
-                <div class="hero-content">
-
-                    <p class="eyebrow">
-                        <span class="bracket">[</span>Computer Information Systems Student<span class="bracket">]</span>
-                    </p>
-
-                    <h1>
-                        Hi, I&rsquo;m
-                        <span>Pranjal Neupane.</span>
-                    </h1>
-
-                    <h2>
-                        I build practical software using Java,
-                        Python, and web technologies.
-                    </h2>
-
-                    <p class="hero-description">
-                        I am a student at Youngstown State University
-                        interested in software engineering, artificial
-                        intelligence, and technology that supports real
-                        communities.
-                    </p>
-
-                    <p class="coordinates">
-                        41.0998&deg; N, 80.6495&deg; W &mdash; YOUNGSTOWN, OHIO
-                    </p>
-
-                    <div class="hero-buttons">
-
-                        <a
-                            href="#projects"
-                            class="button primary-button"
-                        >
-                            View Projects
-                        </a>
-
-                    </div>
-
-                    <div class="social-links">
-
-                        <a
-                            href="https://github.com/pranjalneupane11"
-                            target="_blank"
-                        >
-                            GitHub
-                        </a>
-
-                        <a
-                            href="https://www.linkedin.com/in/pranjal-neupane-1b67b1316"
-                            target="_blank"
-                        >
-                            LinkedIn
-                        </a>
-
-                        <a
-                            href="mailto:pneupane05@student.ysu.edu"
-                        >
-                            Email
-                        </a>
-
-                    </div>
-
-                </div>
-
-
-                <div class="hero-image-container">
-
-                    <div class="image-background"></div>
-
-                    <div class="image-frame">
-                        <img
-                            src="assets/pranjal-neupane.jpg.png"
-                            alt="Pranjal Neupane"
-                            class="profile-image"
-                        >
-                    </div>
-
-                    <div class="availability-card">
-
-                        <span class="availability-dot"></span>
-
-                        <span>
-                            Open to software engineering internships
-                        </span>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- About Section -->
-        <section id="about" class="section">
-
-            <div class="container about-grid">
-
-                <div class="section-heading">
-
-                    <p class="sheet-number">Sheet 01 / 05</p>
-
-                    <p class="eyebrow">
-                        About Me
-                    </p>
-
-                    <h2>
-                        Curious, practical, and always learning.
-                    </h2>
-
-                </div>
-
-
-                <div class="about-content">
-
-                    <p>
-                        I am pursuing a B.S. in Computer Information
-                        Systems at Youngstown State University, with an
-                        expected graduation date of May 2028.
-                    </p>
-
-                    <p>
-                        I enjoy turning ideas into working applications
-                        and strengthening my knowledge of software
-                        development, problem-solving, and modern
-                        technologies.
-                    </p>
-
-                    <p>
-                        My interests include Java, Python, web
-                        development, data structures, algorithms, and
-                        artificial intelligence. My campus work and
-                        internship experience have also strengthened my
-                        teamwork, communication, technical support, and
-                        leadership skills.
-                    </p>
-
-
-                    <div class="education-card">
-
-                        <div>
-                            <p class="small-label">
-                                Education
-                            </p>
-
-                            <h3>
-                                Youngstown State University
-                            </h3>
-
-                            <p>
-                                B.S. in Computer Information Systems
-                            </p>
-
-                            <p>
-                                Expected Graduation: May 2028
-                            </p>
-                        </div>
-
-                        <div class="education-tags">
-
-                            <span>
-                                Honors Program
-                            </span>
-
-                            <span>
-                                International President&rsquo;s Award
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- Skills Section -->
-        <section id="skills" class="section light-section">
-
-            <div class="container">
-
-                <div class="section-title">
-
-                    <p class="sheet-number">Sheet 02 / 05</p>
-
-                    <p class="eyebrow">
-                        Technical Skills
-                    </p>
-
-                    <h2>
-                        Tools I use to build and solve problems.
-                    </h2>
-
-                </div>
-
-
-                <div class="skills-grid">
-
-                    <article class="skill-card">
-
-                        <span class="skill-number">
-                            01
-                        </span>
-
-                        <h3>
-                            Programming Languages
-                        </h3>
-
-                        <div class="tag-list">
-                            <span>Java</span>
-                            <span>Python</span>
-                            <span>C++</span>
-                            <span>JavaScript</span>
-                        </div>
-
-                    </article>
-
-
-                    <article class="skill-card">
-
-                        <span class="skill-number">
-                            02
-                        </span>
-
-                        <h3>
-                            Web Development
-                        </h3>
-
-                        <div class="tag-list">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>Responsive Design</span>
-                        </div>
-
-                    </article>
-
-
-                    <article class="skill-card">
-
-                        <span class="skill-number">
-                            03
-                        </span>
-
-                        <h3>
-                            Core Concepts
-                        </h3>
-
-                        <div class="tag-list">
-                            <span>Object-Oriented Programming</span>
-                            <span>Data Structures</span>
-                            <span>Algorithms</span>
-                            <span>Debugging</span>
-                        </div>
-
-                    </article>
-
-
-                    <article class="skill-card">
-
-                        <span class="skill-number">
-                            04
-                        </span>
-
-                        <h3>
-                            Tools and Systems
-                        </h3>
-
-                        <div class="tag-list">
-                            <span>Git</span>
-                            <span>GitHub</span>
-                            <span>VS Code</span>
-                            <span>Hardware Troubleshooting</span>
-                        </div>
-
-                    </article>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- Projects Section -->
-        <section id="projects" class="section">
-
-            <div class="container">
-
-                <div class="projects-heading">
-
-                    <div>
-                        <p class="sheet-number">Sheet 03 / 05</p>
-
-                        <p class="eyebrow">
-                            Selected Projects
-                        </p>
-
-                        <h2>
-                            Projects that show how I think and build.
-                        </h2>
-                    </div>
-
-                    <a
-                        href="https://github.com/pranjalneupane11"
-                        target="_blank"
-                        class="github-link"
-                    >
-                        View GitHub &rarr;
-                    </a>
-
-                </div>
-
-
-                <div class="projects-grid">
-
-                    <!-- Featured Project -->
-                    <article class="project-card featured-project">
-
-                        <div class="project-image project-blue">
-                            <div class="project-image-grid" aria-hidden="true"></div>
-
-                            <span>
-                                Community
-                            </span>
-
-                            <strong>
-                                OCCHA
-                            </strong>
-
-                            <span>
-                                Vision Platform
-                            </span>
-
-                        </div>
-
-
-                        <div class="project-content">
-
-                            <div class="project-top-row">
-
-                                <p class="project-category">
-                                    Featured Project
-                                </p>
-
-                                <span class="status-badge">
-                                    In Progress
-                                </span>
-
-                            </div>
-
-                            <h3>
-                                OCCHA Community Vision Platform
-                            </h3>
-
-                            <p>
-                                A community-focused website designed to
-                                present ideas for OCCHA&rsquo;s newly acquired
-                                lot, display concept visuals, and support
-                                community feedback during the planning
-                                process.
-                            </p>
-
-                            <div class="tag-list">
-                                <span>HTML</span>
-                                <span>CSS</span>
-                                <span>JavaScript</span>
-                                <span>GitHub Pages</span>
-                            </div>
-
-                        </div>
-
-                    </article>
-
-
-                    <!-- AI Study Planner -->
-                    <article class="project-card">
-
-                        <div class="project-image project-dark">
-                            <div class="project-image-grid" aria-hidden="true"></div>
-
-                            <span>
-                                Plan
-                            </span>
-
-                            <strong>
-                                AI Study Planner
-                            </strong>
-
-                            <span>
-                                Prioritize
-                            </span>
-
-                        </div>
-
-
-                        <div class="project-content">
-
-                            <p class="project-category">
-                                Java Application
-                            </p>
-
-                            <h3>
-                                AI Study Planner
-                            </h3>
-
-                            <p>
-                                An object-oriented task scheduling
-                                application using ArrayList and HashMap
-                                to organize priorities and generate
-                                weekly study plans.
-                            </p>
-
-                            <div class="tag-list">
-                                <span>Java</span>
-                                <span>OOP</span>
-                                <span>Collections</span>
-                            </div>
-
-                        </div>
-
-                    </article>
-
-
-                    <!-- Emergency Response System -->
-                    <article class="project-card">
-
-                        <div class="project-image project-red">
-                            <div class="project-image-grid" aria-hidden="true"></div>
-
-                            <span>
-                                Priority-Based
-                            </span>
-
-                            <strong>
-                                Emergency Response
-                            </strong>
-
-                            <span>
-                                Alert System
-                            </span>
-
-                        </div>
-
-
-                        <div class="project-content">
-
-                            <p class="project-category">
-                                C++ Application
-                            </p>
-
-                            <h3>
-                                Emergency Response System
-                            </h3>
-
-                            <p>
-                                A priority-based alert processing
-                                simulation using structured input,
-                                condition checks, and efficient decision
-                                logic.
-                            </p>
-
-                            <div class="tag-list">
-                                <span>C++</span>
-                                <span>Data Structures</span>
-                                <span>Algorithms</span>
-                            </div>
-
-                        </div>
-
-                    </article>
-
-
-                    <!-- Quiz Application -->
-                    <article class="project-card">
-
-                        <div class="project-image project-purple">
-                            <div class="project-image-grid" aria-hidden="true"></div>
-
-                            <span>
-                                Learn
-                            </span>
-
-                            <strong>
-                                Puzzle &amp; Quiz
-                            </strong>
-
-                            <span>
-                                Score
-                            </span>
-
-                        </div>
-
-
-                        <div class="project-content">
-
-                            <p class="project-category">
-                                Java Application
-                            </p>
-
-                            <h3>
-                                Educational Puzzle &amp; Quiz App
-                            </h3>
-
-                            <p>
-                                An interactive learning application with
-                                dynamic questions, scoring logic, modular
-                                object-oriented design, and user-input
-                                validation.
-                            </p>
-
-                            <div class="tag-list">
-                                <span>Java</span>
-                                <span>OOP</span>
-                                <span>Validation</span>
-                            </div>
-
-                        </div>
-
-                    </article>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- Experience Section -->
-        <section id="experience" class="section light-section">
-
-            <div class="container">
-
-                <div class="section-title">
-
-                    <p class="sheet-number">Sheet 04 / 05</p>
-
-                    <p class="eyebrow">
-                        Experience
-                    </p>
-
-                    <h2>
-                        Technical work and community collaboration.
-                    </h2>
-
-                </div>
-
-
-                <div class="timeline">
-
-                    <!-- CITY Internship -->
-                    <article class="timeline-item">
-
-                        <div class="timeline-date">
-                            Summer 2026
-                        </div>
-
-                        <div class="timeline-content">
-
-                            <h3>
-                                CITY Program Intern
-                            </h3>
-
-                            <h4>
-                                Economic Action Group &middot; OCCHA Expansion Project
-                            </h4>
-
-                            <p>
-                                Collaborating with Team Fusion4 to assess
-                                community needs, develop design concepts,
-                                prepare presentations, and support a
-                                community-informed vision for OCCHA&rsquo;s new
-                                multi-use space.
-                            </p>
-
-                        </div>
-
-                    </article>
-
-
-                    <!-- CSIS Job -->
-                    <article class="timeline-item">
-
-                        <div class="timeline-date">
-                            2025&ndash;Present
-                        </div>
-
-                        <div class="timeline-content">
-
-                            <h3>
-                                Student Desk Assistant / Technician
-                            </h3>
-
-                            <h4>
-                                CSIS Department &middot; Youngstown State University
-                            </h4>
-
-                            <p>
-                                Diagnose hardware, operating-system, and
-                                network issues; maintain lab systems; and
-                                support students and faculty with
-                                day-to-day technical needs.
-                            </p>
-
-                        </div>
-
-                    </article>
-
-
-                    <!-- Resident Monitor -->
-                    <article class="timeline-item">
-
-                        <div class="timeline-date">
-                            Summer 2025
-                        </div>
-
-                        <div class="timeline-content">
-
-                            <h3>
-                                Student Resident Monitor
-                            </h3>
-
-                            <h4>
-                                YSU Summer Residential Program
-                            </h4>
-
-                            <p>
-                                Supervised students, supported academic
-                                participation, and assisted with web
-                                development and project-based learning
-                                activities.
-                            </p>
-
-                        </div>
-
-                    </article>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- Contact Section -->
-        <section id="contact" class="section">
-
-            <div class="container contact-card">
-
-                <div class="grid-backdrop" aria-hidden="true"></div>
-
-                <div class="contact-inner">
-
-                    <p class="sheet-number">Sheet 05 / 05</p>
-
-                    <p class="eyebrow contact-eyebrow">
-                        Let&rsquo;s Connect
-                    </p>
-
-                    <h2>
-                        Interested in working together?
-                    </h2>
-
-                    <p>
-                        I am open to software engineering internships,
-                        collaborative projects, and opportunities to
-                        learn while contributing to a strong team.
-                    </p>
-
-                    <div class="contact-buttons">
-
-                        <a
-                            href="mailto:pneupane05@student.ysu.edu"
-                            class="button white-button"
-                        >
-                            Email Me
-                        </a>
-
-                        <a
-                            href="https://www.linkedin.com/in/pranjal-neupane-1b67b1316"
-                            target="_blank"
-                            class="button outline-button"
-                        >
-                            LinkedIn
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-    </main>
-
-
-    <!-- Footer -->
-    <footer class="footer">
-
-        <div class="container footer-content">
-
-            <p>
-                &copy; <span id="current-year"></span> Pranjal Neupane
-            </p>
-
-            <p>
-                Built with HTML, CSS, and JavaScript.
-            </p>
-
+  <div class="cursor" aria-hidden="true"><span></span></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a href="#top" class="nav-status" aria-label="Back to top">
+      <span class="pulse"></span>
+      <span class="nav-status-text">Open to software engineering internships</span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main">
+      <a href="#work">Work<sup>[3]</sup></a>
+      <a href="#experience">Experience<sup>[3]</sup></a>
+      <a href="#skills">Skills</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="btn btn-dark nav-cta">Let's Talk <span class="arrow">↗</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="hero-stage" id="heroStage">
+        <p class="hero-kicker" data-depth="0.15">
+          <span>CS Honors @ Youngstown State</span>
+          <span class="dot"></span>
+          <span>Youngstown, Ohio</span>
+        </p>
+
+        <h1 class="hero-name" id="heroName" data-depth="0.25" aria-label="Pranjal Neupane">
+          <span class="word first"><span class="word-inner">PRANJAL</span></span>
+          <span class="word last"><span class="word-inner">NEUPANE</span></span>
+        </h1>
+
+        <div class="hero-photo" data-depth="0.55">
+          <div class="hero-glow"></div>
+          <img src="assets/img/pranjal.webp" alt="Portrait of Pranjal Neupane in a navy blazer" width="720" height="720" fetchpriority="high">
         </div>
 
-    </footer>
+        <span class="chip chip-1" data-depth="1.1">Java</span>
+        <span class="chip chip-2" data-depth="0.9">Spring Boot</span>
+        <span class="chip chip-3" data-depth="1.3">React</span>
+        <span class="chip chip-4" data-depth="1">♪ Guitar</span>
+      </div>
 
+      <div class="hero-intro">
+        <h2>Full-Stack Developer</h2>
+        <p>I'm a Computer Science Honors student building secure, well-tested apps with Java, Spring Boot and React.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-dark">Let's collaborate <span class="arrow">↗</span></a>
+          <a href="#work" class="btn btn-ghost">See my work</a>
+        </div>
+      </div>
 
-    <script src="script.js"></script>
+      <ul class="hero-social">
+        <li><a href="https://github.com/pranjalneupane11" target="_blank" rel="noopener"><span class="ico">GH</span>GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/pranjal-neupane-1b67b1316" target="_blank" rel="noopener"><span class="ico">in</span>LinkedIn</a></li>
+        <li><a href="https://www.youtube.com/@Pranjalneupane81" target="_blank" rel="noopener"><span class="ico">▶</span>YouTube</a></li>
+        <li><a href="mailto:pneupane05@student.ysu.edu"><span class="ico">@</span>Email</a></li>
+      </ul>
 
+      <div class="scroll-hint" aria-hidden="true"><span></span>Scroll</div>
+    </section>
+
+    <!-- ============ STATEMENT ============ -->
+    <section class="statement" id="statement" aria-label="What I do">
+      <div class="statement-sticky">
+        <div class="statement-photo">
+          <img src="assets/img/pranjal.webp" alt="" width="720" height="720" loading="lazy">
+        </div>
+        <p class="statement-text" id="statementText">My work lives where clean code meets real people. I build full-stack software that is secure, tested and useful, from campus help desks to the community around me.</p>
+        <span class="statement-dot" aria-hidden="true"></span>
+      </div>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section class="stats" aria-label="Highlights">
+      <div class="stat" data-reveal>
+        <strong><span data-count="3.59" data-decimals="2">3.59</span></strong>
+        <span>GPA · University Honors Program</span>
+      </div>
+      <div class="stat" data-reveal>
+        <strong><span data-count="469">469</span></strong>
+        <span>Test cases recorded in my AI-agent testing study</span>
+      </div>
+      <div class="stat" data-reveal>
+        <strong><span data-count="3">3</span></strong>
+        <span>Full-stack apps built &amp; shipped</span>
+      </div>
+      <div class="stat" data-reveal>
+        <strong><span data-count="15">15</span>+</strong>
+        <span>Students mentored in web coding workshops</span>
+      </div>
+    </section>
+
+    <!-- ============ WORK ============ -->
+    <section class="work section" id="work">
+      <div class="section-head" data-reveal>
+        <span class="label">01 / Selected work</span>
+        <h2>Things I've <em>built</em></h2>
+      </div>
+
+      <div class="stack">
+        <!-- 01 OfficeQue -->
+        <article class="card" style="--i:0">
+          <div class="card-info">
+            <div class="card-meta"><span>01</span><span>Fall 2026 · Team of 3</span></div>
+            <h3>OfficeQue</h3>
+            <p class="card-sub">Virtual queue &amp; appointment system</p>
+            <p>A full-stack office-hours platform deployed on Render, with virtual queues, appointment scheduling, messaging and three role-based dashboards.</p>
+            <ul class="card-points">
+              <li>Layered REST APIs, relational persistence and scheduling conflict detection</li>
+              <li>Session auth, role authorization and CSRF protection with Spring Security</li>
+              <li>Honors study with four AI testing agents: 469 test cases, 33 issues found, 86 new JUnit tests and Playwright E2E checks</li>
+            </ul>
+            <div class="tags"><span>Java 21</span><span>Spring Boot</span><span>React</span><span>TypeScript</span><span>PostgreSQL</span><span>Docker</span><span>JUnit</span><span>Playwright</span></div>
+            <div class="card-links">
+              <a href="https://officeque-final.onrender.com/" target="_blank" rel="noopener" class="btn btn-accent">Live demo <span class="arrow">↗</span></a>
+              <a href="https://github.com/pranjalneupane11/officeque-public" target="_blank" rel="noopener" class="btn btn-ghost-light">GitHub <span class="arrow">↗</span></a>
+            </div>
+          </div>
+          <div class="card-visual" data-tilt aria-hidden="true">
+            <div class="mock">
+              <div class="mock-bar"><i></i><i></i><i></i><span>officeque · queue</span></div>
+              <div class="mock-body">
+                <div class="q-head"><b>CS 3700 · Office hours</b><span class="live">● Live</span></div>
+                <div class="q-row now"><span class="q-pos">Now</span><span class="q-name">Student A</span><span class="q-tag">Debugging</span></div>
+                <div class="q-row"><span class="q-pos">#2</span><span class="q-name">Student B</span><span class="q-tag">Project</span></div>
+                <div class="q-row"><span class="q-pos">#3</span><span class="q-name">Student C</span><span class="q-tag">Exam</span></div>
+                <div class="q-row"><span class="q-pos">#4</span><span class="q-name">Student D</span><span class="q-tag">Quiz</span></div>
+                <div class="q-foot"><span>Avg wait</span><b>6 min</b></div>
+              </div>
+            </div>
+            <div class="float-badge fb-1">✓ 86 JUnit tests</div>
+            <div class="float-badge fb-2">3 dashboards</div>
+          </div>
+        </article>
+
+        <!-- 02 Campus Fix AI -->
+        <article class="card" style="--i:1">
+          <div class="card-info">
+            <div class="card-meta"><span>02</span><span>Fall 2026</span></div>
+            <h3>Campus Fix AI</h3>
+            <p class="card-sub">IT ticketing &amp; asset management</p>
+            <p>A full-stack help desk with 10 REST endpoints for tickets, technician assignment, resolution workflows and asset tracking.</p>
+            <ul class="card-points">
+              <li>Server-side OpenAI triage classifies each issue, scores its priority and suggests a fix</li>
+              <li>Manual fallback keeps the help desk working if the AI is unavailable</li>
+            </ul>
+            <div class="tags"><span>Java</span><span>Spring Boot</span><span>React</span><span>PostgreSQL</span><span>REST APIs</span><span>OpenAI API</span></div>
+            <div class="card-links">
+              <a href="https://github.com/pranjalneupane11/campus-fix-ai" target="_blank" rel="noopener" class="btn btn-accent">GitHub <span class="arrow">↗</span></a>
+            </div>
+          </div>
+          <div class="card-visual" data-tilt aria-hidden="true">
+            <div class="mock">
+              <div class="mock-bar"><i></i><i></i><i></i><span>campus-fix · tickets</span></div>
+              <div class="mock-body">
+                <div class="ticket">
+                  <div class="t-top"><b>#1042 · Lab printer offline</b><span class="pri high">High</span></div>
+                  <div class="t-ai"><span>AI triage</span> Hardware · Suggest: restart spooler service</div>
+                </div>
+                <div class="ticket">
+                  <div class="t-top"><b>#1041 · VPN won't connect</b><span class="pri med">Med</span></div>
+                  <div class="t-ai"><span>AI triage</span> Network · Suggest: reset client profile</div>
+                </div>
+                <div class="ticket">
+                  <div class="t-top"><b>#1039 · New monitor request</b><span class="pri low">Low</span></div>
+                  <div class="t-ai"><span>Assigned</span> Asset tracking · Tech #4</div>
+                </div>
+              </div>
+            </div>
+            <div class="float-badge fb-1">10 REST endpoints</div>
+            <div class="float-badge fb-2">AI + manual fallback</div>
+          </div>
+        </article>
+
+        <!-- 03 CommunityPulse AI -->
+        <article class="card" style="--i:2">
+          <div class="card-info">
+            <div class="card-meta"><span>03</span><span>Summer 2026</span></div>
+            <h3>CommunityPulse AI</h3>
+            <p class="card-sub">Civic feedback analytics</p>
+            <p>A civic feedback platform that turns resident comments into a clear picture of recurring concerns.</p>
+            <ul class="card-points">
+              <li>SQL aggregation, filterable history and a dashboard of recurring concerns</li>
+              <li>AI-assisted sentiment, category and priority classification</li>
+            </ul>
+            <div class="tags"><span>Java</span><span>Spring Boot</span><span>React</span><span>PostgreSQL</span><span>OpenAI API</span></div>
+            <div class="card-links">
+              <a href="https://github.com/pranjalneupane11/communitypulse-ai" target="_blank" rel="noopener" class="btn btn-accent">GitHub <span class="arrow">↗</span></a>
+            </div>
+          </div>
+          <div class="card-visual" data-tilt aria-hidden="true">
+            <div class="mock">
+              <div class="mock-bar"><i></i><i></i><i></i><span>communitypulse · dashboard</span></div>
+              <div class="mock-body">
+                <div class="q-head"><b>Recurring concerns</b><span class="muted">Last 30 days</span></div>
+                <div class="bars">
+                  <div class="bar" style="--h:88%"><span>Roads</span></div>
+                  <div class="bar" style="--h:64%"><span>Parks</span></div>
+                  <div class="bar" style="--h:72%"><span>Safety</span></div>
+                  <div class="bar" style="--h:40%"><span>Transit</span></div>
+                  <div class="bar" style="--h:52%"><span>Housing</span></div>
+                </div>
+                <div class="sentiment"><span style="--w:58%" class="pos"></span><span style="--w:27%" class="neu"></span><span style="--w:15%" class="neg"></span></div>
+                <div class="q-foot"><span>Sentiment</span><b>58% positive</b></div>
+              </div>
+            </div>
+            <div class="float-badge fb-1">Sentiment AI</div>
+            <div class="float-badge fb-2">SQL analytics</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="experience section" id="experience">
+      <div class="section-head" data-reveal>
+        <span class="label">02 / Experience</span>
+        <h2>Where I've <em>worked</em></h2>
+      </div>
+
+      <div class="xp-list">
+        <article class="xp" data-reveal>
+          <span class="xp-date">Summer 2026</span>
+          <div class="xp-main">
+            <h3>Computer Science Intern</h3>
+            <p class="xp-org">Economic Action Group (EAG) · CITY Internship Program · OCCHA Community Expansion Project</p>
+            <ul>
+              <li>Built an interactive HTML/CSS/JavaScript walkthrough of a 1.94-acre community expansion proposal and deployed a live demo for public stakeholder reviews.</li>
+              <li>Used about 30 community responses to refine the UI and navigation, and built a scaled 3D SketchUp site model from GIS parcel measurements.</li>
+            </ul>
+          </div>
+          <span class="xp-place">Youngstown, OH</span>
+        </article>
+
+        <article class="xp" data-reveal>
+          <span class="xp-date">Aug 2025 – Present</span>
+          <div class="xp-main">
+            <h3>Student / Technical Assistant</h3>
+            <p class="xp-org">Youngstown State University · Computer Science &amp; IT Department</p>
+            <ul>
+              <li>Support three computing labs (general, networking and digital forensics) plus classrooms, fixing hardware, Windows/Linux and network issues.</li>
+              <li>Maintain lab software environments and system imaging configurations for daily academic use.</li>
+            </ul>
+          </div>
+          <span class="xp-place">Youngstown, OH</span>
+        </article>
+
+        <article class="xp" data-reveal>
+          <span class="xp-date">Summer 2025</span>
+          <div class="xp-main">
+            <h3>Student Resident Monitor</h3>
+            <p class="xp-org">YSU Summer Residential Program</p>
+            <ul>
+              <li>Mentored 15+ students in HTML/CSS/JavaScript coding workshops while supervising program operations.</li>
+            </ul>
+          </div>
+          <span class="xp-place">Youngstown, OH</span>
+        </article>
+
+        <article class="xp xp-edu" data-reveal>
+          <span class="xp-date">Expected May 2028</span>
+          <div class="xp-main">
+            <h3>B.S. Computer Science, Minor in Mathematics</h3>
+            <p class="xp-org">Youngstown State University · University Honors Program · GPA 3.59</p>
+            <ul>
+              <li>Coursework: Data Structures, OOP (Java), Software Engineering, Cloud Computing &amp; Big Data, Discrete Structures, Linear Algebra.</li>
+            </ul>
+          </div>
+          <span class="xp-place">Education</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="skills section" id="skills">
+      <div class="section-head" data-reveal>
+        <span class="label">03 / Toolkit</span>
+        <h2>What I <em>work with</em></h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="sphere-wrap" data-reveal>
+          <div class="sphere" id="sphere" aria-hidden="true"></div>
+          <p class="sphere-hint">Move your mouse to spin it</p>
+        </div>
+
+        <div class="skill-groups">
+          <div class="skill-group" data-reveal>
+            <h3>Languages</h3>
+            <p>Java · Python · JavaScript · TypeScript · C++ · SQL · HTML5/CSS3</p>
+          </div>
+          <div class="skill-group" data-reveal>
+            <h3>Frameworks &amp; databases</h3>
+            <p>Spring Boot · Spring Security · Spring Data JPA · React · PostgreSQL · REST APIs</p>
+          </div>
+          <div class="skill-group" data-reveal>
+            <h3>Cloud &amp; DevOps</h3>
+            <p>Docker · Git · GitHub · GitHub Actions (CI/CD) · Linux · Render · AWS EC2</p>
+          </div>
+          <div class="skill-group" data-reveal>
+            <h3>Testing &amp; tools</h3>
+            <p>JUnit · Playwright · Maven · Postman · OpenAI API</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT / BEYOND CODE ============ -->
+    <section class="about section" id="about">
+      <div class="section-head" data-reveal>
+        <span class="label">04 / Beyond the code</span>
+        <h2>A little more <em>about me</em></h2>
+      </div>
+
+      <p class="about-lead" data-reveal>Before Youngstown, I presented my own research on traffic flow management at Nepal's National Young Scientist Summit. Now I'm studying Computer Science with a minor in Mathematics. When I'm not coding, you'll find me playing guitar or reading a self-help book.</p>
+
+      <div class="hobbies">
+        <!-- Guitar -->
+        <article class="hobby hobby-guitar" data-tilt data-reveal>
+          <div class="hobby-art guitar-art" id="guitar">
+            <svg viewBox="0 0 300 140" preserveAspectRatio="none" aria-hidden="true">
+              <path class="string" d="M0 20 Q150 20 300 20"/>
+              <path class="string" d="M0 40 Q150 40 300 40"/>
+              <path class="string" d="M0 60 Q150 60 300 60"/>
+              <path class="string" d="M0 80 Q150 80 300 80"/>
+              <path class="string" d="M0 100 Q150 100 300 100"/>
+              <path class="string" d="M0 120 Q150 120 300 120"/>
+            </svg>
+            <span class="notes" aria-hidden="true"><i>♪</i><i>♫</i><i>♪</i></span>
+          </div>
+          <h3>Guitar</h3>
+          <p>Playing guitar is how I unwind. Like coding, it rewards patience and practice. <span class="hint">Run your mouse across the strings.</span></p>
+        </article>
+
+        <!-- Reading -->
+        <article class="hobby hobby-books" data-tilt data-reveal>
+          <div class="hobby-art books-art" aria-hidden="true">
+            <div class="book b1"><span>Habits</span></div>
+            <div class="book b2"><span>Mindset</span></div>
+            <div class="book b3"><span>Focus</span></div>
+            <div class="book b4"><span>Growth</span></div>
+          </div>
+          <h3>Self-help books</h3>
+          <p>I read self-help books to build better habits, stay disciplined and keep growing, in code and in life.</p>
+        </article>
+
+        <!-- YouTube -->
+        <a class="hobby hobby-yt" href="https://www.youtube.com/@Pranjalneupane81" target="_blank" rel="noopener" data-tilt data-reveal>
+          <div class="hobby-art yt-art" aria-hidden="true">
+            <div class="yt-screen"><span class="yt-play"></span></div>
+          </div>
+          <h3>My YouTube channel <span class="arrow">↗</span></h3>
+          <p>@Pranjalneupane81. Visit the channel and subscribe.</p>
+        </a>
+      </div>
+
+      <div class="awards">
+        <div class="award" data-reveal>
+          <span class="award-ico">★</span>
+          <div>
+            <h3>International President's Award</h3>
+            <p>A merit scholarship from YSU, awarded on admission to the University Honors Program.</p>
+          </div>
+        </div>
+        <div class="award" data-reveal>
+          <span class="award-ico">◆</span>
+          <div>
+            <h3>Presenter, National Young Scientist Summit</h3>
+            <p>Presented my original research on traffic flow management in Nepal.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact">
+      <span class="label label-light">05 / Contact</span>
+      <h2 class="contact-title"><span>Let's build</span><span>something <em>real.</em></span></h2>
+      <a class="contact-mail" href="mailto:pneupane05@student.ysu.edu">pneupane05@student.ysu.edu <span class="arrow">↗</span></a>
+      <div class="contact-links">
+        <a href="https://www.linkedin.com/in/pranjal-neupane-1b67b1316" target="_blank" rel="noopener">LinkedIn <span class="arrow">↗</span></a>
+        <a href="https://github.com/pranjalneupane11" target="_blank" rel="noopener">GitHub <span class="arrow">↗</span></a>
+        <a href="https://www.youtube.com/@Pranjalneupane81" target="_blank" rel="noopener">YouTube <span class="arrow">↗</span></a>
+      </div>
+      <footer class="footer">
+        <span>© <span id="year">2026</span> Pranjal Neupane</span>
+        <span>Youngstown, Ohio · 41.0998° N, 80.6495° W</span>
+        <a href="#top">Back to top ↑</a>
+      </footer>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
 </body>
 </html>
